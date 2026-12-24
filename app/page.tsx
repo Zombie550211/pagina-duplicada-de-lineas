@@ -354,6 +354,10 @@ export default function Home() {
       {/* NAV */}
       <nav>
         <div className="nav-left">
+          <Link href="/" className="nav-logo" aria-label="Connecting, volver al inicio">
+            <Image src="/images/connecting-logo.webp" alt="" width={36} height={36} priority />
+            <span className="nav-logo-text">Connecting</span>
+          </Link>
           <Link href="#servicios" className="nav-link">Servicios</Link>
           <Link href="#familiar"  className="nav-link">Familias</Link>
           <Link href="#planes"    className="nav-link">Planes</Link>
