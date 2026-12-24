@@ -704,13 +704,14 @@ export default function Home() {
 
       {/* FOOTER */}
       <footer className="footer" id="contacto">
+        <Link href="/" className="footer-marca" aria-label="Connecting linea-latina.com, volver al inicio">
+          <Image src="/images/connecting-logo.webp" alt="" width={48} height={48} />
+          <span>Connecting<small>linea-latina.com</small></span>
+        </Link>
+        <p className="footer-aviso">
+          Connecting ayuda a personas en Estados Unidos a conocer sus opciones de telefonía móvil y a contratar con proveedores participantes. No somos una compañía de red móvil, no somos proveedores oficiales de las compañías y no representamos a ningún operador, salvo que se indique expresamente. El contrato de servicio lo haces directamente con el proveedor que elijas. La disponibilidad, los precios, las promociones y las condiciones finales dependen de los términos de cada proveedor, que puede cambiarlos sin aviso previo. Las marcas, nombres comerciales y logotipos de terceros pertenecen a sus respectivos dueños.
+        </p>
         <div className="footer-grid">
-          <div className="footer-brand">
-            <h4>Quiénes Somos</h4>
-            <p>Agente independiente de servicios móviles. Comparamos planes de varios proveedores participantes en las mejores redes 5G de Estados Unidos.</p>
-            <Link href="/#quienes-somos" className="footer-brand-link">Conocer más →</Link>
-            <p className="footer-brand-loc">Texas, EE.UU.</p>
-          </div>
           <div className="footer-col">
             <h4>Servicios</h4>
             <Link href="#servicios">Planes Móviles</Link>
@@ -734,7 +735,7 @@ export default function Home() {
           </div>
         </div>
         <div className="footer-bottom">
-          <span>© 2026 Connecting S.A. de C.V. · Agente independiente de servicios móviles.</span>
+          <span>© 2026 Connecting S.A. de C.V.</span>
           <span>
             <Link href="/privacidad">Privacidad</Link> &nbsp;·&nbsp;
             <Link href="/terminos">Términos</Link> &nbsp;·&nbsp;
