@@ -26,8 +26,8 @@ const TCPA_CONSENT_TEXT =
   'cualquier momento respondiendo STOP o pidiéndolo a un asesor. Aplican tarifas de ' +
   'mensajes y datos.'
 
-const PHONE = '+18884702820'
-const PHONE_DISPLAY = '+1 (888) 470-2820'
+const PHONE = '+18883091249'
+const PHONE_DISPLAY = '+1 (888) 309-1249'
 
 // Horario real de atencion. Se declara una sola vez: antes vivia duplicado como
 // "24/7" en cuatro sitios y como el horario correcto solo en el footer.

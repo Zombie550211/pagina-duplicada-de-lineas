@@ -37,7 +37,7 @@ const sections = [
   },
   {
     title: 'Consentimiento para Comunicaciones (TCPA)',
-    body: 'Solo le contactamos si marcó de forma expresa la casilla de autorización del formulario, que nunca viene premarcada. Esos mensajes tratarán sobre cómo configurar su servicio, ayuda técnica y ofertas especiales. Este consentimiento no es condición para contratar ningún servicio. Si cambia de opinión, puede pedirnos que no le llamemos más respondiendo STOP o llamando al +1 (888) 470-2820, y lo añadiremos a nuestra lista interna de "No llamar".',
+    body: 'Solo le contactamos si marcó de forma expresa la casilla de autorización del formulario, que nunca viene premarcada. Esos mensajes tratarán sobre cómo configurar su servicio, ayuda técnica y ofertas especiales. Este consentimiento no es condición para contratar ningún servicio. Si cambia de opinión, puede pedirnos que no le llamemos más respondiendo STOP o llamando al +1 (888) 309-1249, y lo añadiremos a nuestra lista interna de "No llamar".',
   },
   {
     title: 'Limitación de Responsabilidad',
@@ -53,8 +53,8 @@ const sections = [
   },
   {
     title: 'Contacto',
-    body: 'Si tiene preguntas sobre estos Términos y Condiciones, puede contactarnos a través de los canales oficiales publicados en linea-latina.com o llamando al +1 (888) 470-2820, de lunes a domingo de 8:00 a. m. a 9:00 p. m. (hora central).',
-    phone: '+18884702820',
+    body: 'Si tiene preguntas sobre estos Términos y Condiciones, puede contactarnos a través de los canales oficiales publicados en linea-latina.com o llamando al +1 (888) 309-1249, de lunes a domingo de 8:00 a. m. a 9:00 p. m. (hora central).',
+    phone: '+18883091249',
   },
 ]
 
@@ -94,10 +94,10 @@ export default function TerminosPage() {
             )}
             {s.body.split('\n\n').map((para, j) => (
               <p key={j} style={{ fontSize: '.95rem', color: '#475569', lineHeight: 1.8, marginBottom: '.8rem' }}>
-                {s.phone && para.includes('+1 (888) 470-2820') ? (
+                {s.phone && para.includes('+1 (888) 309-1249') ? (
                   <>
-                    {para.replace('+1 (888) 470-2820', '')}
-                    <a href={`tel:${s.phone}`} style={{ color: '#1D4ED8', fontWeight: 700 }}>+1 (888) 470-2820</a>
+                    {para.replace('+1 (888) 309-1249', '')}
+                    <a href={`tel:${s.phone}`} style={{ color: '#1D4ED8', fontWeight: 700 }}>+1 (888) 309-1249</a>
                   </>
                 ) : para}
               </p>
